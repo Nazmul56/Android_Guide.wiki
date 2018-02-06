@@ -27,6 +27,5 @@ Make Observer from another class
         instance.getMessage().observe(this,
                 msg -> socketTv.setText(msg));
 ```
-links
-http://www.zoftino.com/android-livedata-examples
-https://developer.android.com/reference/android/arch/lifecycle/LiveData.html
+* http://www.zoftino.com/android-livedata-examples
+* https://developer.android.com/reference/android/arch/lifecycle/LiveData.html
